@@ -1,0 +1,16 @@
+{
+  "brand": "ShopX",
+  "nav": { "home": "Home", "catalog": "Catalog", "about": "About", "contact": "Contact", "add": "Add Product", "cart": "Cart", "login": "Login", "logout": "Logout" },
+  "home": { "title": "A Modern Storefront", "subtitle": "Catalog, cart, auth & product management — full Front-End with local storage.", "shop_now": "Shop Now", "learn_more": "Learn More" },
+  "auth": { "login": "Login", "register": "Create Account", "name": "Name", "email": "Email", "password": "Password", "have_account": "Already have an account?", "no_account": "Don't have an account?", "go_login": "Login", "go_register": "Create Account", "error_login": "Invalid credentials", "error_email_used": "Email already used" },
+  "catalog": { "title": "Catalog", "search": "Search products…", "all": "All", "sort": { "recom": "Recommended", "priceAsc": "Price: Low to High", "priceDesc": "Price: High to Low", "nameAsc": "Name: A-Z" }, "reset": "Reset", "no_results": "No matching results.", "load_more": "Load more" },
+  "product": { "add_to_cart": "Add to Cart", "category": "Category", "tags": "Tags", "similar": "Similar Products" },
+  "cart": { "title": "Shopping Cart", "empty": "Your cart is empty.", "total": "Total", "checkout": "Checkout", "clear": "Clear", "remove": "Remove" },
+  "add": { "title": "Add Product", "image": "Image URL", "price": "Price ($)", "tags_hint": "Tags (comma separated)", "success": "Product added!", "submit": "Add" },
+  "footer": { "line1": "Front-End demo", "line2": "Amman — Tabarbour | Tailwind design" },
+  "contact": { "title": "Contact", "name": "Name", "email": "Email", "message": "Your message", "send": "Send" },
+  "lang": { "ar": "العربية", "en": "English" },
+  "theme": { "light": "Light", "dark": "Dark" },
+  "seo": { "home": "ShopX — A modern multilingual storefront", "catalog": "ShopX — Product catalog", "about": "ShopX — About", "contact": "ShopX — Contact", "login": "ShopX — Login", "register": "ShopX — Create Account", "add": "ShopX — Add Product" },
+  "toast": { "added_to_cart": "Added to cart", "cart_cleared": "Cart cleared" }
+}

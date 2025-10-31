@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تسجيل الدخول |   متجر أبو درويش</title>
+  <meta name="description" content="تسجيل الدخول إلى حسابك.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/favicon.png">
+  <meta name="theme-color" content="#8b5cf6">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="container row">
+<div class="brand" data-i18n="brand">متجر أبو درويش</div>
+      <div class="spacer"></div>
+      <a href="./products.html" data-i18n="nav_products">المنتجات</a>
+      <a href="./about.html" data-i18n="nav_about">من نحن</a>
+      <a class="active btn outline" href="./login.html" data-i18n="nav_login">تسجيل الدخول</a>
+      <button class="btn" id="toggleLangBtn">AR/EN</button>
+    </div>
+  </nav>
+
+  <section class="container">
+    <form class="form" id="loginForm">
+      <h2 style="margin-top:0" data-i18n="login_title">تسجيل الدخول</h2>
+      <input class="input" id="email" type="email" placeholder="البريد الإلكتروني" required
+             data-i18n-placeholder="email_placeholder">
+      <input class="input" id="password" type="password" placeholder="كلمة المرور" minlength="6" required
+             data-i18n-placeholder="password_placeholder">
+      <div class="help">
+        <span data-i18n="forgot">نسيت كلمة المرور؟</span>
+        <a href="#" data-i18n="reset">استعادة</a>
+      </div>
+      <button class="btn" style="margin-top:14px; width:100%" data-i18n="login_btn">دخول</button>
+    </form>
+  </section>
+
+  <script src="./app.js"></script>
+  <script>
+    App.init();
+    document.getElementById('loginForm').addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const email = document.getElementById('email').value.trim();
+      const pass  = document.getElementById('password').value;
+    
+      alert(App.t('login_success') + '\n' + email);
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

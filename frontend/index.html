@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title> متجر أبو درويش  | الصفحة الرئيسية</title>
+  <meta name="description" content="متجر بواجهة عصرية، دعم لغتين، ومنتجات مختارة بعناية.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/favicon.png">
+  <meta name="theme-color" content="#8b5cf6">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Nav -->
+  <nav class="nav">
+  <div class="container row">
+<div class="brand" data-i18n="brand">متجر أبو درويش</div>
+    <div class="spacer"></div>
+
+    <a href="./products.html" data-i18n="nav_products">المنتجات</a>
+    <a href="./about.html" data-i18n="nav_about">من نحن</a>
+    <a href="./login.html" class="btn outline" data-i18n="nav_login">تسجيل الدخول</a>
+
+    
+    <a href="./cart.html" class="btn outline" style="position:relative">
+      <span data-i18n="nav_cart">السلة</span>
+      <span id="cartBadge" class="badge">0</span>
+    </a>
+    <button class="btn outline" id="darkModeBtn">🌙</button>
+    <button class="btn" id="toggleLangBtn">AR/EN</button>
+  </div>
+</nav>
+
+
+  <!-- Hero -->
+  <section class="container">
+    <div class="hero">
+      <!-- ضع صورة محلية بـ /assets/hero.jpg أو اترك الرابط الجاهز -->
+      <img src="https://picsum.photos/1400/600?grayscale" alt="Store hero" loading="eager">
+      <div class="overlay"></div>
+      <div class="content">
+        <h1 id="heroTitle" data-i18n="heroTitle">واجهة متجر عصرية</h1>
+        <p id="heroSub" data-i18n="heroSub">كل ما تحتاجه من منتجات بجودة عالية وسعر مناسب.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured products -->
+  <section class="container">
+    <h2 style="margin:18px 0" data-i18n="featured">منتجات مختارة</h2>
+    <div class="grid" id="featuredGrid"></div>
+  </section>
+
+  <script src="./app.js"></script>
+  <script>
+    App.init();                  // لغة + اتجاه + ترجمة
+    App.renderFeatured(8);       // أول 8 منتجات في الرئيسية
+  </script>
+</body>
+</html>

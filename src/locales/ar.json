@@ -1,0 +1,16 @@
+{
+  "brand": "ShopX",
+  "nav": { "home": "الرئيسية", "catalog": "الكتالوج", "about": "من نحن", "contact": "تواصل", "add": "إضافة منتج", "cart": "السلة", "login": "دخول", "logout": "خروج" },
+  "home": { "title": "واجهة متجر عصرية", "subtitle": "كتالوج، سلة، تسجيل/إنشاء حساب، وإضافة منتجات — Front-End كامل بحفظ محلي.", "shop_now": "تسوّق الآن", "learn_more": "اعرف أكثر" },
+  "auth": { "login": "تسجيل الدخول", "register": "إنشاء حساب", "name": "الاسم", "email": "البريد الإلكتروني", "password": "كلمة المرور", "have_account": "لديك حساب؟", "no_account": "ليس لديك حساب؟", "go_login": "سجّل الدخول", "go_register": "إنشاء حساب", "error_login": "بيانات الدخول غير صحيحة", "error_email_used": "البريد مستخدم مسبقاً" },
+  "catalog": { "title": "الكتالوج", "search": "ابحث عن منتج…", "all": "الكل", "sort": { "recom": "الأفضل ترتيباً", "priceAsc": "السعر: من الأقل للأعلى", "priceDesc": "السعر: من الأعلى للأقل", "nameAsc": "الاسم: أ-ي" }, "reset": "إعادة تعيين", "no_results": "لا توجد نتائج مطابقة.", "load_more": "تحميل المزيد" },
+  "product": { "add_to_cart": "أضف للسلة", "category": "التصنيف", "tags": "وسوم", "similar": "منتجات مشابهة" },
+  "cart": { "title": "سلة المشتريات", "empty": "السلة فارغة.", "total": "الإجمالي", "checkout": "متابعة الطلب", "clear": "تفريغ السلة", "remove": "حذف" },
+  "add": { "title": "إضافة منتج", "image": "رابط الصورة", "price": "السعر ($)", "tags_hint": "وسوم (مفصولة بفاصلة)", "success": "تم إضافة المنتج!", "submit": "إضافة" },
+  "footer": { "line1": "واجهة Front-End تجريبية", "line2": "عمان – طبربور | تصميم عصري بـ Tailwind" },
+  "contact": { "title": "تواصل", "name": "الاسم", "email": "البريد", "message": "رسالتك", "send": "إرسال" },
+  "lang": { "ar": "العربية", "en": "English" },
+  "theme": { "light": "فاتح", "dark": "داكن" },
+  "seo": { "home": "ShopX — واجهة متجر عصرية ثنائية اللغة", "catalog": "ShopX — كتالوج المنتجات", "about": "ShopX — من نحن", "contact": "ShopX — تواصل", "login": "ShopX — تسجيل الدخول", "register": "ShopX — إنشاء حساب", "add": "ShopX — إضافة منتج" },
+  "toast": { "added_to_cart": "تمت الإضافة للسلة", "cart_cleared": "تم تفريغ السلة" }
+}
